@@ -23,11 +23,11 @@ Between assignments, class tests, projects and exams, it's easy to lose track of
 
 ## ✨ Features
 
-- ➕ **Add tasks quickly** and keep all your study work in one place
-- ✅ **Mark tasks as completed** with a single click
-- 🗑️ **Delete tasks** you no longer need
-- 📊 **See your progress at a glance** on the dashboard
-- ⚡ **Fast and lightweight**, built with React and Vite
+- **Add tasks quickly** and keep all your study work in one place
+- **Mark tasks as completed** with a single click
+- **Delete tasks** you no longer need
+- **See your progress at a glance** on the dashboard
+- **Fast and lightweight**, built with React and Vite
 
 ---
 
